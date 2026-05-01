@@ -1,14 +1,26 @@
 Reflexión de verificación responsable
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:laura Garzón 
+Fecha:27/04/2026
+Nombre de la rama:Laura_Garzon
 
-Escribe una reflexión de 8 a 10 líneas respondiendo las siguientes preguntas:
+Escribe una reflexión de 8 a 10 líneas respondiendo las siguientes preguntas
+ 
+No debemos compartir información sin verificarla porque puede ser falsa o engañosa, generando confusión, daño a terceros o la propagación de noticias incorrectas. Verificar responsablemente lo que publicamos protege a la comunidad al evitar rumores y miedo, manteniendo un entorno seguro y de confianza. Además, la accesibilidad es fundamental para la inclusión digital, ya que elimina barreras y permite que todas las personas, sin importar sus capacidades, puedan participar y aprovechar la tecnología. Finalmente, herramientas como el formulario "Participa" fomentan la participación ciudadana al dar un espacio para expresar opiniones e ideas, fortaleciendo así la comunicación y el compromiso colectivo.
+ 
 
 1. ¿Por qué no se debe compartir cualquier información sin verificar?
+ No se debe compartir información sin verificar porque puede ser falsa, inexacta o engañosa. Al difundir datos no comprobados, se corre el riesgo de generar confusión, causar daño a personas o instituciones, y contribuir a la propagación de rumores o noticias falsas. Esto puede afectar la reputación de otros, generar pánico innecesario o incluso tener consecuencias legales. Verificar la fuente y la veracidad de la información antes de compartirla es fundamental para mantener la confianza y la seguridad en el entorno digital y social.
 2. ¿Cómo ayuda la verificación responsable a proteger a una comunidad?
+ 
+La verificación responsable ayuda a proteger a la comunidad al evitar la difusión de noticias falsas, rumores o información dañina que podría generar miedo, confusión o conflictos. Al asegurarnos de que lo que compartimos es verdadero y confiable, preservamos la confianza entre las personas y mantenemos un entorno seguro y ordenado. También previene que se tomen decisiones equivocadas basadas en datos incorrectos, protegiendo así el bienestar colectivo y la estabilidad social.
+ 
+ 
 3. ¿Por qué la accesibilidad también es una forma de inclusión digital?
+ 
+La accesibilidad es clave para la inclusión digital porque garantiza que todas las personas, independientemente de sus capacidades físicas, sensoriales o cognitivas, puedan usar y disfrutar de las tecnologías y la información. Cuando los sitios web, aplicaciones y contenidos son accesibles, eliminan barreras que impiden la participación, permitiendo que todos se conecten, aprendan y se expresen en el mundo digital. De esta forma, la accesibilidad asegura que nadie quede excluido de los beneficios y oportunidades que ofrece internet.
+ 
 4. ¿Qué relación tiene el formulario “Participa” con la participación ciudadana?
 
-Respuesta:
+El formulario “Participa” es una herramienta directa que facilita la participación ciudadana, ya que permite a las personas expresar sus opiniones, hacer sugerencias, reportar problemas o contribuir con ideas. Al ofrecer un canal sencillo y accesible, invita a los ciudadanos a involucrarse activamente en los asuntos que les afectan, fortaleciendo la comunicación entre la comunidad y las instituciones, y promoviendo una ciudadanía más consciente y comprometida.
+ 
