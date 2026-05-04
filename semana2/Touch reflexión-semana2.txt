@@ -1,0 +1,4 @@
+Reflexión de la semana
+
+¿Por qué es importante para un desarrollador saber usar la terminal para navegar y organizar archivos dentro de un proyecto?
+Saber usar la terminal para navegar y organizar archivos es fundamental para cualquier desarrollador, casi como aprender a caminar antes de correr. No es solo una cuestión de eficiencia, sino de control profundo sobre tu entorno de trabajo. Cuando estás en un proyecto, manejar tus archivos con la terminal te da una agilidad increíble, permitiéndote moverte, copiar o eliminar elementos rápidamente sin depender de la interfaz gráfica. Además, muchas herramientas de desarrollo, como Git o los gestores de paquetes, se operan principalmente desde ahí. Entender cómo funciona la estructura de directorios y manipularla directamente te da una comprensión más sólida de tu proyecto y te hace mucho más productivo y autónomo. Es una habilidad que, una vez dominada, te ahorra tiempo y te empodera como profesional.
